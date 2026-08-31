@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123047,100:0F2436&height=250&section=header&text=Swarneil%20Pradhan&fontSize=58&fontColor=E8FBF7&fontAlignY=35&desc=AI%2FML%20Engineer%20%2F%2F%20Full-Stack%20Developer%20%2F%2F%20Data%20and%20BI&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Swarneil Pradhan banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123047,100:0F2436&height=250&section=header&text=Swarneil%20Pradhan&fontSize=58&fontColor=E8FBF7&fontAlignY=35&desc=AI%2FML%20Engineer%20%2F%2F%20Backend%20Systems%20%2F%2F%20Model%20to%20Production&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Swarneil Pradhan banner" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=5EEAD4&center=true&vCenter=true&width=760&lines=AI%2FML+Engineer+%26+Full-Stack+Developer;Building+agentic+AI%2C+RAG+systems+%26+local-first+tools;Senior+BI+Analyst+%40+Goodwill+Industries+of+San+Antonio;Shipping+end-to-end%2C+from+model+to+UI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=5EEAD4&center=true&vCenter=true&width=760&lines=AI%2FML+Engineer+%26+Backend+Developer;Building+agentic+AI%2C+RAG+systems+%26+neural+retrieval;From+model+architecture+to+production+backend;Shipping+production+code%2C+not+just+notebooks)](https://git.io/typing-svg)
 
 <br/>
 
@@ -18,14 +18,16 @@
 
 ### About Me
 
-I'm a Senior BI Analyst at **Goodwill Industries of San Antonio (GWSA)**, where I operate as a one-person technical team spanning software engineering, AI/ML systems, financial modeling, data engineering, and geoanalytics. Outside of that, I build end-to-end AI products on my own time — local-first desktop agents, agentic RAG platforms, and neural retrieval systems — going the full distance from model to production UI.
+I build AI systems end-to-end — model architecture, retrieval pipelines, backend infrastructure, and the production UI that ships them. My focus is agentic AI, RAG architectures, neural retrieval, and the backend engineering that turns a model into something people can actually run.
+
+Four independent products shipped so far: a local-first desktop AI agent, a neural recommendation engine, an LLM safety-rails prototype for care-ops triage, and an AI analyst workspace for financial data — each one taken from architecture diagram to working release, not left as a notebook.
 
 I hold an **MS in Management Information Systems** from UT Dallas and a **BE in Computer Engineering** from the University of Pune.
 
 **Right now I'm focused on:**
 - 🖥️ Building **[LocalMind](https://github.com/Swarneil1905/LocalMind)** — a privacy-first, local-only desktop AI agent (Tauri + Rust + Ollama)
 - 🧠 Designing agentic pipelines and retrieval architectures (RAG, HyDE, two-tower recommenders)
-- 📊 Automating BI/FP&A workflows with multi-model ML forecasting at GWSA
+- ⚙️ Backend systems for ML products — FastAPI services, vector search infra, production deployment
 
 <br/>
 
