@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123047,100:0F2436&height=230&section=header&text=Swarneil%20Pradhan&fontSize=56&fontColor=E8FBF7&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Analytics%20Engineer%20%C2%B7%20Agentic%20%26%20Local-first%20AI&descAlignY=58&descSize=19&animation=fadeIn" width="100%" alt="Swarneil Pradhan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123047,100:0F2436&height=230&section=header&text=Swarneil%20Pradhan&fontSize=56&fontColor=E8FBF7&fontAlignY=36&desc=AI%20Engineer%20%7C%20Analytics%20Engineer%20%7C%20Agentic%20and%20Local-first%20AI&descAlignY=58&descSize=19&animation=fadeIn" width="100%" alt="Swarneil Pradhan" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2800&pause=1100&color=5EEAD4&center=true&vCenter=true&width=760&lines=Multi-agent+systems+you+can+actually+supervise;Local-first+AI+that+keeps+your+data+on+your+machine;RAG%2C+retrieval+and+LLM+observability;Data+platforms+on+Microsoft+Fabric+%26+SQL+Server)](https://github.com/Swarneil1905)
 
@@ -154,7 +154,6 @@ An AI analyst workspace for SEC filings and macro data: RAG over local models, s
 
 <img src="https://streak-stats.demolab.com/?user=Swarneil1905&theme=tokyonight&hide_border=true&background=0D1220&ring=2DD4BF&fire=5EEAD4&currStreakLabel=5EEAD4" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swarneil1905&bg_color=0D1220&color=5EEAD4&line=2DD4BF&point=E8FBF7&area=true&area_color=2DD4BF&hide_border=true&radius=6" width="100%" alt="Contribution graph" />
 
 </div>
 
